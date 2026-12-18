@@ -86,7 +86,6 @@ datacore-gstack (this module, thin integration layer)
     skills/gate/      -- quality gate runner for nightshift
     skills/retro-dc/  -- retro wrapper with engram capture
     agents/           -- nightshift gate runner agent
-    lib/              -- bridge: reads gstack outputs, routes to Datacore
 ```
 
 gstack is a runtime dependency, not bundled. Updates are independent.
